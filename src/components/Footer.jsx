@@ -1,5 +1,5 @@
 import React from 'react'
-
+// import { Link } from 'react-router-dom'
 function Footer() {
   return (
     <div className="container">
@@ -26,6 +26,7 @@ function Footer() {
         </ul>
         <p className="text-center text-body-secondary">© 2025 Company, Inc</p>
       </footer>
+      {/* <li><Link to={<Footer />} /></li> */}
     </div>
   )
 }

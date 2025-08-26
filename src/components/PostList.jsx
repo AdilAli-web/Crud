@@ -1,17 +1,24 @@
-import React from 'react'
+import React, { useContext } from 'react'
+import Post from './Post'
+import { Posting } from './StoreData'
 
-function PostList({ state }) {
+function PostList() {
+  const { post } = useContext(Posting)
   return (
-    <div>
-      {state.map((post, index) => (
-        <div key={index} className='post'>
+    <>
+      {post && post.length > 0 ? (
+        post.map((p, index) => (
+          <Post
+            key={p.id || index}
+            index={index}
+            post={p}
 
-          <h3>{post.name}</h3>
-          <h3>{post.pass}</h3>
-        </div>
-
-      ))}
-    </div>
+          />
+        ))
+      ) : (
+        <p>No posts available</p>
+      )}
+    </>
   )
 }
 

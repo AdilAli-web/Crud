@@ -4,8 +4,17 @@
 
 }
 .side{
-  height: 100vh;
+  /* height: 100vh; */
+  min-height: 100vh;
+  position: sticky;
+
 }
 .content-container{
   width: 100% ;
+}
+.bxw{
+  border: 2px solid red;
+  border-radius: 40px;
+  padding: 20px;
+  margin: 20px;
 }
