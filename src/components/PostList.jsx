@@ -1,7 +1,9 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import Post from './Post'
+import { Posting } from './StoreData'
 
-function PostList({ post, handleDelete, handleEdit }) {
+function PostList() {
+  const { post } = useContext(Posting)
   return (
     <>
       {post && post.length > 0 ? (
@@ -10,8 +12,7 @@ function PostList({ post, handleDelete, handleEdit }) {
             key={p.id || index}
             index={index}
             post={p}
-            handleDelete={handleDelete}
-            handleEdit={handleEdit}
+
           />
         ))
       ) : (

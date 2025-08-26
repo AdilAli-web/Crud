@@ -1,8 +1,10 @@
-import { useRef } from "react"
+import { useContext, useRef } from "react"
+import { Posting } from "./StoreData"
 
 
-function CreatePost({ addNewPost }) {
+function CreatePost() {
   // const newpost = useRef('')
+  const { addNewPost } = useContext(Posting)
   const newpost = useRef(null)
 
   function addPost() {

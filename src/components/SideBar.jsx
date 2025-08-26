@@ -1,7 +1,9 @@
-import React from 'react'
+import React, { useContext } from 'react'
+import { Posting } from './StoreData';
 
 
-function SideBar({ view, setView }) {
+function SideBar() {
+  const { view, setView } = useContext(Posting)
   function handleClick(viewName) {
     setView(viewName);
   }
