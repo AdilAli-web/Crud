@@ -13,8 +13,39 @@
   width: 100% ;
 }
 .bxw{
-  border: 2px solid red;
+  border: 2px solid rgb(0, 0, 0);
   border-radius: 40px;
   padding: 20px;
-  margin: 20px;
+  margin: 120px;
+
+}
+.haxx{
+  
+/* border-bottom: 0 ; */
+position: relative;
+display: inline-block;
+padding: 8px 16px;
+text-decoration: none;
+color:white;
+font-size: 18px;
+
+}
+.haxx::after{
+  content: '';
+  position: absolute;
+  left: 0;
+  /* right: 0; */
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: black;
+  transition: width 0.3 ease;
+
+}
+.haxx:hover{
+  /* border-bottom: 1px solid white ; */
+  width: 100%;
+  /* width: 20px; */
+
+
 }

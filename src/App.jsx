@@ -45,6 +45,8 @@ function App() {
 function MainContent() {
   const { view } = useContext(Posting);
 
+
+
   return (
     <div className='app-container'>
       <SideBar />
