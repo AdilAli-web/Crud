@@ -1,7 +1,7 @@
 import React, { useContext } from 'react'
 import { Posting } from './StoreData';
 
-
+import '../App.css'
 function SideBar() {
   const { view, setView } = useContext(Posting)
   function handleClick(viewName) {
@@ -15,7 +15,7 @@ function SideBar() {
         <use xlinkHref="#bootstrap"></use></svg> <span className="fs-4">Sidebar
       </span> </a> <hr /> <ul className="nav nav-pills flex-column mb-auto">
         <li className="nav-item" onClick={() => handleClick('home')}>
-          <a href="#" className={`nav-link text-white ${view === 'home' && 'active'} `} aria-current="page">
+          <a href="#" className={`nav-link text-white haxx ${view === 'home' && 'active'} `} aria-current="page">
             <svg className="bi pe-none me-2" width="16" height="16" aria-hidden="true">
               <use xlinkHref="#home">
               </use></svg>
@@ -23,7 +23,7 @@ function SideBar() {
           </a>
         </li>
         <li onClick={() => handleClick('Create Post')}>
-          <a href="#" className={`nav-link text-white ${view === 'Create Post' && 'active'} `}>
+          <a href="#" className={`nav-link text-white haxx ${view === 'Create Post' && 'active'} `}>
             <svg className="bi pe-none me-2" width="16" height="16" aria-hidden="true">
               <use xlinkHref="#speedometer2">
               </use>
